@@ -1,0 +1,63 @@
+name = "ASQCIFormalization"
+version = "0.1.0"
+allowNonModules = true
+defaultTargets = ["ASQCI", "Theorem1", "Corollary1", "Theorem2", "Corollary2", "Proposition1", "Proposition2", "Proposition3", "Lemma1", "Lemma2"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc2"
+
+[[lean_lib]]
+name = "ASQCI"
+srcDir = "Common"
+
+[[lean_lib]]
+name = "Theorem1"
+srcDir = "Theorem-1-ASQCI-convergence"
+roots = ["Theorem1"]
+
+[[lean_lib]]
+name = "Corollary1"
+srcDir = "Corollary-1-ASQD-convergence"
+roots = ["Corollary1"]
+
+[[lean_lib]]
+name = "Theorem2"
+srcDir = "Theorem-2-ASQCI-advantage"
+roots = ["Theorem2"]
+
+[[lean_lib]]
+name = "Corollary2"
+srcDir = "Corollary-2-ASQD-advantage"
+roots = ["Corollary2"]
+
+[[lean_lib]]
+name = "Proposition1"
+srcDir = "Proposition-1-star-family"
+roots = ["Proposition1"]
+
+[[lean_lib]]
+name = "Proposition2"
+srcDir = "Proposition-2-H2-chain"
+roots = ["Proposition2"]
+
+[[lean_lib]]
+name = "Proposition3"
+srcDir = "Proposition-3-noise"
+roots = ["Proposition3"]
+
+[[lean_lib]]
+name = "Lemma1"
+srcDir = "Lemma-1"
+roots = ["Lemma1"]
+
+[[lean_lib]]
+name = "Lemma2"
+srcDir = "Lemma-2"
+roots = ["Lemma2"]
